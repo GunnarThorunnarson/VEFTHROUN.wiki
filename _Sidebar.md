@@ -1,6 +1,6 @@
 ### Efnisyfirlit
 
-* [Kennsluáætlun](https://github.com/GunnarThorunnarson/VEFTHROUN/upload) 
+* [Kennsluáætlun](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/VEF%C3%9E2V%C3%9E05DU_H20.pdf) 
 
 
 ### Verkefni 
