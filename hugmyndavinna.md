@@ -4,5 +4,6 @@
 1. Þarfagreining 
 2. brainstorming
 3. User stories and flows
-4. Wireframe
-   * [](https://frontendmasters.com/books/front-end-handbook/2019/)
+4. Wireframe & Mockup
+   * [Draw.io](https://www.draw.io/)
+   * [UXPin tól](https://www.uxpin.com/)
