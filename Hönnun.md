@@ -5,6 +5,7 @@
 3. User stories and flows
 4. Wireframe
 
+<!--
 
 ### Notendaupplifun (UX)
 * [UX Project Checklist](https://uxchecklist.github.io/)
@@ -15,5 +16,7 @@
 * [Material Design](https://material.io/)
 
 ### CSS söfn og frameworks
-
 ### CSS Architecture
+
+-->
+
