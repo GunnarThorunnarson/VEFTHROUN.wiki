@@ -3,7 +3,7 @@
 
 ## Þarfagreining
 
-**User stories, use cases and user flows**
+**User stories** og **use cases**
 User story identifies who the user is, what she needs, and why she needs it.
 
   * [How to Tell the User’s Story](https://www.chrbutler.com/how-to-tell-the-users-story)
