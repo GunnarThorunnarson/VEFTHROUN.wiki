@@ -7,7 +7,7 @@
 User story identifies who the user is, what she needs, and why she needs it.
 
   * [How to Tell the User’s Story](https://www.chrbutler.com/how-to-tell-the-users-story)
-  * Sjá nánar á netinu (googla)
+  * Sjá meira efni á netinu (googla)
 
 ## Wireframe & Mockup
 
