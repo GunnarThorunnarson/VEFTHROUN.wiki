@@ -1,8 +1,12 @@
 [UX Project Checklist](https://uxchecklist.github.io/)
 
 
-## Þarfagreining 
-Brainstorminng,  User stories and flows
+## Þarfagreining
+
+**User stories, use cases and user flows**
+
+User story identifies who the user is, what she needs, and why she needs it.
+* [How to Tell the User’s Story](https://www.chrbutler.com/how-to-tell-the-users-story)
 
 
 ## Wireframe & Mockup
