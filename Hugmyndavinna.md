@@ -1,5 +1,7 @@
 [UX Project Checklist](https://uxchecklist.github.io/)
 
+---
+
 ### Use cases and User's Story
 User story identifies who the user is, what she needs, and why she needs it.
 
