@@ -3,11 +3,13 @@
 
 ## Þarfagreining
 
-**Users, user stories** og **use cases, use scenes**
+###Use cases and User's Story
 User story identifies who the user is, what she needs, and why she needs it.
 
   * [How to Tell the User’s Story](https://www.chrbutler.com/how-to-tell-the-users-story)
   * [Use Cases](https://www.usability.gov/how-to-and-tools/methods/use-cases.html)
+
+---
 
 ## Wireframe & Mockup
 
