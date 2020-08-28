@@ -12,7 +12,8 @@ Brainstorminng,  User stories and flows
    * [How to make your first wireframe (+ video!)](https://www.invisionapp.com/inside-design/how-to-wireframe/)
    * [Ítarefni: Web Design: Wireframes to Prototypes (Coursera)](https://www.coursera.org/learn/web-design-wireframes-prototypes?action=enroll)
     <!-- [Learn to Wireframe (kostar)](https://blog.teamtreehouse.com/learn-to-wireframe) -->
-**Wireframe og Mockup tól**:
+
+### Wireframe og Mockup tól**:
  
 - [Draw.io](https://www.draw.io/)
 - [UXPin](https://www.uxpin.com/)
