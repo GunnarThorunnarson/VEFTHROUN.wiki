@@ -1,12 +1,11 @@
-## Hugmyndavinna
 [UX Project Checklist](https://uxchecklist.github.io/)
 
 
-### Þarfagreining 
+## Þarfagreining 
 Brainstorminng,  User stories and flows
 
 
-### Wireframe & Mockup
+## Wireframe & Mockup
 
    * [Wireframing for beginners](https://uxmastery.com/wireframing-for-beginners/)
    * [Learning to Wireframe: a Quick Guide](https://blog.balsamiq.com/wireframe-guide/)
