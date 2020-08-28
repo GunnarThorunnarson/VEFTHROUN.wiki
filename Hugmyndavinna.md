@@ -10,6 +10,7 @@ User story identifies who the user is, what she needs, and why she needs it.
 
 
 ## Wireframe & Mockup
+Wireframes, focus on functionality, behavior, and priority of content.
 
    * [Wireframing for beginners](https://uxmastery.com/wireframing-for-beginners/)
    * [Learning to Wireframe: a Quick Guide](https://blog.balsamiq.com/wireframe-guide/)
