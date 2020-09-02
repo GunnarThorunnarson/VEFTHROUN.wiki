@@ -19,7 +19,7 @@ Wireframes, focus on functionality, behavior, and priority of content. Hér eru 
     <!-- [Learn to Wireframe (kostar)](https://blog.teamtreehouse.com/learn-to-wireframe) -->
 
 #### Wireframe og Mockup tól:
- 
+  - [Wireframes til prentunar](https://sneakpeekit.com/)
   - [Draw.io](https://www.draw.io/)
   - [UXPin](https://www.uxpin.com/)
   - [balsamiq](https://balsamiq.com/wireframes/)
