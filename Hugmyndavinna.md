@@ -2,14 +2,14 @@
 
 ---
 
-### Use cases and User's Story
+## Use cases and User's Story
 User story identifies who the user is, what she needs, and why she needs it.
 
   * [How to Tell the User’s Story](https://www.chrbutler.com/how-to-tell-the-users-story)
   * [Use Cases](https://www.usability.gov/how-to-and-tools/methods/use-cases.html)
 
 
-### Wireframe 
+## Wireframes 
 Wireframes, focus on functionality, behavior, and priority of content. 
 <br> Hér eru nokkur sýnidæmi [Wireframes by Top UX Designers](https://medium.com/inspiration-supply/wireframes-by-top-ux-designers-d6922d34ddb8)
 
