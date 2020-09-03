@@ -13,11 +13,9 @@ User story identifies who the user is, what she needs, and why she needs it.
 Wireframes, focus on functionality, behavior, and priority of content. 
 <br> Hér eru nokkur sýnidæmi [Wireframes by Top UX Designers](https://medium.com/inspiration-supply/wireframes-by-top-ux-designers-d6922d34ddb8)
 
-   * [Wireframing for beginners](https://uxmastery.com/wireframing-for-beginners/)
-   * [Learning to Wireframe: a Quick Guide](https://blog.balsamiq.com/wireframe-guide/)
+   * [Wireframing for beginners](https://uxmastery.com/wireframing-for-beginners/) og [myndband](https://www.youtube.com/watch?v=KnZrypOaVCg&feature=youtu.be)
    * [How to make your first wireframe (+ video!)](https://www.invisionapp.com/inside-design/how-to-wireframe/)
    * [Ítarefni: Web Design: Wireframes to Prototypes (Coursera)](https://www.coursera.org/learn/web-design-wireframes-prototypes?action=enroll)
-    <!-- [Learn to Wireframe (kostar)](https://blog.teamtreehouse.com/learn-to-wireframe) -->
 
 #### Wireframe tól:
   - [Wireframes til prentunar](https://sneakpeekit.com/)
