@@ -4,8 +4,9 @@
 * [Hugmyndavinna](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Hugmyndavinna)
 
 ### Verkefni 
+
+* [Verkefni 1](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/Verkefni/Verkefni1.md)
 <!--
-* [Verkefni 1]()
 * [Verkefni 2]()
 * [Verkefni 3]()
 * [Verkefni 4]()
