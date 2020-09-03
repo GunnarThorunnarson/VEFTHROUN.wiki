@@ -3,9 +3,10 @@
 ---
 
 ## Þarfagreining
-User story identifies who the user is, what she needs, and why she needs it.
 
-  * [How to Tell the User’s Story](https://www.chrbutler.com/how-to-tell-the-users-story)
+  * [User’s Story](https://www.chrbutler.com/how-to-tell-the-users-story)
+    - identifies who the user is, what she needs, and why she needs it.
+  * [User Flows](https://careerfoundry.com/en/blog/ux-design/what-are-user-flows/)
 
 
 ## Wireframes 
