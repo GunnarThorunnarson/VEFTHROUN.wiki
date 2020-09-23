@@ -9,7 +9,7 @@
 * [Build a PWA Using Only Vanilla JavaScript](https://levelup.gitconnected.com/build-a-pwa-using-only-vanilla-javascript-bdf1eee6f37a)
 * [Responsible JavaScript: sites vs apps - 3 vefgreinar](https://alistapart.com/article/responsible-javascript-part-1/)
 
-#### Vanilla JS
-- Nota import/export, class og skoða modules 
+### Vanilla JS
+- Nota import/export, class, skoða modules og hönnunarmynstur
 - [How I Implemented my own SPA Routing System in Vanilla JS](https://medium.com/@bryanmanuele/how-i-implemented-my-own-spa-routing-system-in-vanilla-js-49942e3c4573)
 - [Webpacks](https://webpack.js.org/)
