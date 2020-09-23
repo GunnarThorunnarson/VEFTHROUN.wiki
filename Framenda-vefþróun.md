@@ -22,7 +22,9 @@
 
 ---
 
-### Frameworks [13 Best JavaScript Framework For 2020](https://www.lambdatest.com/blog/best-javascript-framework-2020/)
+### Frameworks 
+
+[13 Best JavaScript Framework For 2020](https://www.lambdatest.com/blog/best-javascript-framework-2020/)
 
 #### Vue.js
 - Learn Vue.js for free https://scrimba.com/course/glearnvue
