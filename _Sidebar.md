@@ -2,6 +2,8 @@
 
 * [Kennsluáætlun](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Kennslu%C3%A1%C3%A6tlun) 
 * [Hugmyndavinna](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Hugmyndavinna)
+* [Framenda vefþróun](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Framenda-vef%C3%BEr%C3%B3un)
+* [Vefhönnun](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Vefh%C3%B6nnun)
 
 ### Verkefni 
 
