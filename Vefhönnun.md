@@ -1,10 +1,10 @@
-
-<!--
-### Vefhönnun (webdesign)
+### Vefhönnun 
 * [Material Design](https://material.io/)
+* [design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers)
 
-### CSS söfn og frameworks
+### CSS söfn 
+ - í vinnslu
+
 ### CSS Architecture
-
--->
+ - í vinnslu
 
