@@ -5,7 +5,8 @@ _Í vinnslu_
 - [HTML5 APIs](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5)
 
 #### Web Scraping
-- [Web Scraping with Node.js (freeCodeCamp)](https://www.youtube.com/watch?v=eUYMiztBEdY)
+- [The Ultimate Guide to Web Scraping with Node.js](https://www.freecodecamp.org/news/the-ultimate-guide-to-web-scraping-with-node-js-daa2027dcd3/)
+- [Web Scraping with Node.js (myndband)](https://www.youtube.com/watch?v=eUYMiztBEdY)
 
 #### Skýþjónustur
 - [Firebase](https://firebase.google.com/products#develop-products)
