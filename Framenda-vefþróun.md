@@ -1,12 +1,15 @@
 ## Guides
 * [The 2020 Web Developer Roadmap](https://levelup.gitconnected.com/the-2020-web-developer-roadmap-76503ddfb327)
 * [Framendavefþróun - handbók](https://frontendmasters.com/books/front-end-handbook/2019/)
+* [Responsible JavaScript: sites vs apps - 3 vefgreinar](https://alistapart.com/article/responsible-javascript-part-1/)
 
 ---
 
-### PWA og SPA
+### Progressive Web Apps (PWA) 
 * [Build a PWA Using Only Vanilla JavaScript](https://levelup.gitconnected.com/build-a-pwa-using-only-vanilla-javascript-bdf1eee6f37a)
-* [Responsible JavaScript: sites vs apps - 3 vefgreinar](https://alistapart.com/article/responsible-javascript-part-1/)
+* [PWAs: A Beginner’s Guide for 2020](https://www.codeinwp.com/blog/progressive-web-apps-beginners-guide-pwa/)
+* [How to build a PWA from scratch with HTML, CSS, and JavaScript](https://www.freecodecamp.org/news/build-a-pwa-from-scratch-with-html-css-and-javascript/)
+
 
 ---
 
