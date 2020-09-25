@@ -21,7 +21,6 @@
 ### JS söfn 
 
 - [Tiny Express-inspired client-side router.](https://github.com/visionmedia/page.js)
-- [Webpacks](https://webpack.js.org/)
 - [How I Implemented my own SPA Routing System in Vanilla JS](https://medium.com/@bryanmanuele/how-i-implemented-my-own-spa-routing-system-in-vanilla-js-49942e3c4573)
 
 ---
