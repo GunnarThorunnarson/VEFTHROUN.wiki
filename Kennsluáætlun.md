@@ -10,3 +10,10 @@
   - **Föstudagur**: Vinnutími/hópavinna í Teams. 
 
 ---
+
+#### Vika 40 - (28.09 - 04.10)
+
+  - **Miðvikudagur**: Vinnutími í Teams. 
+  - **Föstudagur**: Vinnutími í Teams. 
+
+---
