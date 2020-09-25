@@ -4,7 +4,7 @@
 
 ---
 
-### Progressive Web Apps (PWA) og _Single page App (SPA)_
+### Progressive Web Apps (PWA)
 
 #### Vefgreinar
 * [Responsible JavaScript (vefgreinar)](https://alistapart.com/article/responsible-javascript-part-1/)
