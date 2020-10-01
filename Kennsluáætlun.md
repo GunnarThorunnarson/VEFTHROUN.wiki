@@ -14,13 +14,13 @@
 #### Vika 40 - (28.09 - 04.10)
 
   - **Miðvikudagur**: Vinnutími í Teams. 
-  - **Föstudagur**: Git fyrirlestur í Teams. 
+  - **Föstudagur**: Vinnutími í Teams.
 
 ---
 
 #### Vika 41 - (05.10 - 11.10)
 
-  - **Miðvikudagur**: Vinnutími í Teams. 
+  - **Miðvikudagur**: Git fyrirlestur í Teams.  
   - **Föstudagur**: Vinnutími í Teams. 
 
 ---
