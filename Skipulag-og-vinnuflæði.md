@@ -23,14 +23,8 @@
 ### Vinnuflæði
 - [Git fyrirlestur á íslensku ](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/gogn/Git_fyrirlestur.pdf)
 - [What is version control: centralized vs. DVCS](https://www.atlassian.com/blog/software-teams/version-control-centralized-dvcs)
-
-#### Github flow / Centralized flow
-
 - [Understanding the GitHub flow](https://guides.github.com/introduction/flow/)
 - [How To Avoid Making Giant Pull Requests](https://revelry.co/pull-requests-code-review/)
-
-
-#### Gitflow vinnuflæði.
 - [Gitflow: A successful Git branching model](https://nvie.com/posts/a-successful-git-branching-model/)
 
 <!--
