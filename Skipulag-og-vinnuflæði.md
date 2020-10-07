@@ -14,6 +14,7 @@
 - [Git leiðbeiningar á íslensku](https://github.com/gaui/git)
 - [Git Handbók á íslensku (pdf)](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/gogn/Git_Handbok_islensk.pdf)
 - [Git version control in VS Code](https://code.visualstudio.com/docs/introvideos/versioncontrol)
+- [Working with GitHub in VS Code](https://code.visualstudio.com/docs/editor/github)
 
 
 <!--
