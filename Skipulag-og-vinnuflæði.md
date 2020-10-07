@@ -1,11 +1,28 @@
-#### Skipulag
+### Skipulag
+
+#### Github
+- [How to setup a GitHub organization, project and team](https://github.com/collab-uniba/socialcde4eclipse/wiki/How-to-setup-a-GitHub-organization,-project-and-team)
 - [Github Project managment](https://github.com/features/project-management/)
-- [Scrum]()
+- [About Github project boards](https://docs.github.com/en/free-pro-team@latest/github/managing-your-work-on-github/about-project-boards#templates-for-project-boards)
+- [Mastering Issues](https://guides.github.com/features/issues/#filtering)
+- [Github Learning Lab](https://lab.github.com/)
 
+---
 
-#### Vinnuflæði
+#### Git
+- [Git leiðbeiningar á íslensku](https://github.com/gaui/git)
+- [Git Handbók á íslenksu (pdf)](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/gogn/Git_Handbok_islensk.pdf)
 
-Gitflow vinnuflæði.
+<!--
+- [Ítarefni: Scrum](https://www.scrumguides.org/scrum-guide.html)
+-->
+
+---
+
+### Vinnuflæði
+[Git fyrirlestur á íslensku ](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/gogn/Git_fyrirlestur.pdf)
+
+#### Gitflow vinnuflæði.
 
 ![Skýringarmynd af Gitflow](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/myndir/Gitflow.svg)
 
