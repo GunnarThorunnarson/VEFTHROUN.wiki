@@ -21,7 +21,7 @@
 ---
 
 ### Vinnuflæði
-- [Git fyrirlestur á íslensku ](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/gogn/Git_fyrirlestur.pdf)
+- [Git vinnuflæði fyrirlestur](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/gogn/Git_fyrirlestur.pdf)
 - [What is version control: centralized vs. DVCS](https://www.atlassian.com/blog/software-teams/version-control-centralized-dvcs)
 - [Understanding the GitHub flow](https://guides.github.com/introduction/flow/)
 - [How To Avoid Making Giant Pull Requests](https://revelry.co/pull-requests-code-review/)
