@@ -11,7 +11,7 @@
 
 #### Git
 - [Git leiðbeiningar á íslensku](https://github.com/gaui/git)
-- [Git Handbók á íslenksu (pdf)](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/gogn/Git_Handbok_islensk.pdf)
+- [Git Handbók á íslensku (pdf)](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/gogn/Git_Handbok_islensk.pdf)
 
 <!--
 - [Ítarefni: Scrum](https://www.scrumguides.org/scrum-guide.html)
