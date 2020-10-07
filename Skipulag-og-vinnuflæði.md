@@ -5,7 +5,6 @@
 - [Github Project managment](https://github.com/features/project-management/)
 - [About Github project boards](https://docs.github.com/en/free-pro-team@latest/github/managing-your-work-on-github/about-project-boards#templates-for-project-boards)
 - [Mastering Issues](https://guides.github.com/features/issues/#filtering)
-- [Github Learning Lab](https://lab.github.com/)
 
 ---
 
@@ -15,6 +14,7 @@
 - [Git Handbók á íslensku (pdf)](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/gogn/Git_Handbok_islensk.pdf)
 - [Git version control in VS Code](https://code.visualstudio.com/docs/introvideos/versioncontrol)
 - [Working with GitHub in VS Code](https://code.visualstudio.com/docs/editor/github)
+- [Github Learning Lab](https://lab.github.com/)
 
 
 <!--
