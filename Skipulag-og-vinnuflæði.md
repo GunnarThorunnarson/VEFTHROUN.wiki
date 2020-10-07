@@ -1,6 +1,3 @@
-### Skipulag
-
----
 
 #### Github Managment
 
