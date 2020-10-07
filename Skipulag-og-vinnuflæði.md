@@ -1,5 +1,7 @@
 ### Skipulag
 
+---
+
 #### Github
 - [How to setup a GitHub organization, project and team](https://github.com/collab-uniba/socialcde4eclipse/wiki/How-to-setup-a-GitHub-organization,-project-and-team)
 - [Github Project managment](https://github.com/features/project-management/)
@@ -7,7 +9,6 @@
 - [Mastering Issues](https://guides.github.com/features/issues/#filtering)
 - [Github Learning Lab](https://lab.github.com/)
 
----
 
 #### Git
 - [Git leiðbeiningar á íslensku](https://github.com/gaui/git)
