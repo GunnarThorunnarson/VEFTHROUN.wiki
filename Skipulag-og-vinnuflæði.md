@@ -3,7 +3,8 @@
 
 
 #### Vinnuflæði
-`Gitflow` vinnuflæði.
+
+Gitflow vinnuflæði.
 
 ![Skýringarmynd af Gitflow](https://miro.medium.com/max/823/1*JuVr5mROemkMYdIAgmStLg.png)
 
