@@ -1,5 +1,5 @@
 
-#### Github Managment
+#### Skipulag með GitHub
 
 - [How to setup a GitHub organization, project and team](https://github.com/collab-uniba/socialcde4eclipse/wiki/How-to-setup-a-GitHub-organization,-project-and-team)
 - [Github Project managment](https://github.com/features/project-management/)
