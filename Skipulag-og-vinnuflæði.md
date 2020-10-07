@@ -1,5 +1,6 @@
 #### Skipulag
-[Github Project managment]()
+- [Github Project managment](https://github.com/features/project-management/)
+- [Scrum]()
 
 
 #### Vinnuflæði
