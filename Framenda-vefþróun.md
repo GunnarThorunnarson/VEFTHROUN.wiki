@@ -42,4 +42,6 @@
 
 ---
 #### Skipulag og mynstur.
+- [Organizing your JavaScript code](https://www.theodinproject.com/courses/javascript/lessons/introduction#organizing-your-javascript-code)
 - [Build a state management system with vanilla JavaScript](https://css-tricks.com/build-a-state-management-system-with-vanilla-javascript/)
+
