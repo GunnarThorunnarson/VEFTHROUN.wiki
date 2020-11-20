@@ -41,7 +41,11 @@
 
 
 ---
-#### Skipulag og mynstur.
+
+#### Vanilla JS.
+
 - [Organizing your JavaScript code](https://www.theodinproject.com/courses/javascript/lessons/introduction#organizing-your-javascript-code)
 - [Build a state management system with vanilla JavaScript](https://css-tricks.com/build-a-state-management-system-with-vanilla-javascript/)
+- [Web Components Crash Course (Custom Elements)](https://medium.com/javascript-in-plain-english/web-components-crash-course-7c0df961a8b7)
+- [Web Components Crash Course (Templates)](https://medium.com/javascript-in-plain-english/web-components-crash-course-b0a2feb11be1)
 
