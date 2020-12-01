@@ -1,8 +1,10 @@
-_Í vinnslu_
-
 #### APIs
 - [An Introduction to APIs](https://zapier.com/learn/apis/)
 - [HTML5 APIs](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5)
+
+#### JSON 
+- [Create A REST API With JSON Server](https://medium.com/codingthesmartway-com-blog/create-a-rest-api-with-json-server-36da8680136d)
+- [Node.js & File system](https://nodejs.org/api/fs.html)
 
 #### Web Scraping
 - [Scrape a site with Node and Cheerio in 5 minutes](https://medium.com/@dylan.sather/scrape-a-site-with-node-and-cheerio-in-5-minutes-4617daee3384)
