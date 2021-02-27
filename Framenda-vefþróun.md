@@ -16,6 +16,9 @@
 * [PWAs: A Beginner’s Guide for 2020](https://www.codeinwp.com/blog/progressive-web-apps-beginners-guide-pwa/)
 * [How to build a PWA from scratch with HTML, CSS, and JavaScript](https://www.freecodecamp.org/news/build-a-pwa-from-scratch-with-html-css-and-javascript/)
 
+#### PWA og FLASK
+- [Progressive Web Application Development with Flask](https://www.flaskpwa.com/)
+
 ---
 
 ### JS söfn 
