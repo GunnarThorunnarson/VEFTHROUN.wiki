@@ -1,6 +1,6 @@
 ### Efnisyfirlit
 
-* [Kennsluáætlun](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Kennslu%C3%A1%C3%A6tlun) 
+* [Kennsluáætlun](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/VEF%C3%9E2V%C3%9E05DU.pdf) 
 * [Hugmyndavinna](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Hugmyndavinna)
 * [Skipulag og vinnuflæði](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Skipulag-og-vinnufl%C3%A6%C3%B0i)
 * [Framendavefþróun](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Framenda-vef%C3%BEr%C3%B3un)
