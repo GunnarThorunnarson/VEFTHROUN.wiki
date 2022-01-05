@@ -1,5 +1,5 @@
 
-## Þarfagreining
+### Þarfagreining
 
   * [Hönnunarsprettur](https://blog.kolibri.is/h%C3%B6nnunarsprettir-sem-virka-13def1c083b8) 
   * [User’s Story](https://www.chrbutler.com/how-to-tell-the-users-story)
@@ -8,7 +8,7 @@
 
 ---
 
-## Wireframes 
+### Wireframes 
 
    - Sýnidæmi [Wireframes by Top UX Designers](https://medium.com/inspiration-supply/wireframes-by-top-ux-designers-d6922d34ddb8)
    - [How to make your first wireframe (+ video intro)](https://www.invisionapp.com/inside-design/how-to-wireframe/)
@@ -19,9 +19,10 @@
    - [How paper wireframing will make you a better designer](https://blog.prototypr.io/how-paper-wireframing-will-make-you-a-better-designer-5a57db8dca13)
    - [Wireframes templates til að prenta út](https://sneakpeekit.com/)
 
-#### Tól 
+#### hugbúnaður
   - [Draw.io](https://www.draw.io/)
   - [UXPin (basic)](https://www.uxpin.com/)
 
 ---
 
+[UX Project Checklist](https://uxchecklist.github.io/)
