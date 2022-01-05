@@ -1,13 +1,12 @@
-[UX Project Checklist](https://uxchecklist.github.io/)
-
----
 
 ## Þarfagreining
+
   * [Hönnunarsprettur](https://blog.kolibri.is/h%C3%B6nnunarsprettir-sem-virka-13def1c083b8) 
   * [User’s Story](https://www.chrbutler.com/how-to-tell-the-users-story)
     - identifies who the user is, what she needs, and why she needs it.
   * [User Flows](https://careerfoundry.com/en/blog/ux-design/what-are-user-flows/)
 
+---
 
 ## Wireframes 
 
@@ -25,3 +24,4 @@
   - [UXPin (basic)](https://www.uxpin.com/)
 
 ---
+
