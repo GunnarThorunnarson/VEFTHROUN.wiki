@@ -17,7 +17,7 @@
 
 <!--
    - [Ítarefni: Web Design: Wireframes to Prototypes (Coursera)](https://www.coursera.org/learn/web-design-wireframes-prototypes?action=enroll)
-->
+-->
 #### Pappír
    - [How paper wireframing will make you a better designer](https://blog.prototypr.io/how-paper-wireframing-will-make-you-a-better-designer-5a57db8dca13)
    - [Wireframes templates til að prenta út](https://sneakpeekit.com/)
