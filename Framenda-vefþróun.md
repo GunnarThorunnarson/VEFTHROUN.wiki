@@ -28,7 +28,7 @@
 
 ---
 
-### Frameworks 
+### JS Frameworks 
 
 [13 Best JavaScript Framework For 2020](https://www.lambdatest.com/blog/best-javascript-framework-2020/)
 
@@ -45,7 +45,7 @@
 
 ---
 
-#### Vanilla JS.
+### Vanilla JS.
 
 - [Organizing your JavaScript code](https://www.theodinproject.com/courses/javascript/lessons/introduction#organizing-your-javascript-code)
 - [Build a state management system with vanilla JavaScript](https://css-tricks.com/build-a-state-management-system-with-vanilla-javascript/)
