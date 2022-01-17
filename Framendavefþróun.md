@@ -6,7 +6,6 @@
 
 ### JS Frameworks 
 * [The Most Popular JavaScript Frameworks in 2021](https://javascript.plainenglish.io/the-most-popular-javascript-frameworks-in-2021-a2fe62174df6)
-* [13 Best JavaScript Framework For 2020](https://www.lambdatest.com/blog/best-javascript-framework-2020/)
 - [React](https://reactjs.org/)
 - [Vue.js (Version 3)](https://v3.vuejs.org/)
 - [Svelte](https://svelte.dev/tutorial/basics)
