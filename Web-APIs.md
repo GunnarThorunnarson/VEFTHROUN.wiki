@@ -1,12 +1,8 @@
 #### APIs  
 - [An Introduction to APIs](https://zapier.com/learn/apis/)
-- [HTML5 APIs](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5)
 - [Introduction to web APIs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction)
 - [Third-party APIs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Third_party_APIs)
-
-#### JSON 
 - [Create A REST API With JSON Server](https://medium.com/codingthesmartway-com-blog/create-a-rest-api-with-json-server-36da8680136d)
-- [Node.js & File system](https://nodejs.org/api/fs.html)
 
 <!--
 #### Web Scraping
