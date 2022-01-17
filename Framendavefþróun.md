@@ -17,7 +17,7 @@
 
 ---
 
-### Routing í JavaScript
+### Routing í JavaScript (vanilla)
 
 - [How I Implemented my own SPA Routing System in Vanilla JS](https://medium.com/@bryanmanuele/how-i-implemented-my-own-spa-routing-system-in-vanilla-js-49942e3c4573)
 - [Tiny Express-inspired client-side router](https://github.com/visionmedia/page.js)
