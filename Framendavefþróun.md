@@ -8,16 +8,12 @@
 ### JS Frameworks 
 * [The Most Popular JavaScript Frameworks in 2021](https://javascript.plainenglish.io/the-most-popular-javascript-frameworks-in-2021-a2fe62174df6)
 * [13 Best JavaScript Framework For 2020](https://www.lambdatest.com/blog/best-javascript-framework-2020/)
-
-#### Vue.js
-
-- Learn Vue.js for free https://scrimba.com/course/glearnvue
-- [Routing](https://v3.vuejs.org/guide/routing.html#official-router)
-- [Vue Router for Everyone (myndband)](https://vueschool.io/courses/vue-router-for-everyone?friend=vuejs)
-
-#### Svelte
-- framework-less framework
+- Vue.js
+  - Learn Vue.js for free https://scrimba.com/course/glearnvue
+  - [Routing](https://v3.vuejs.org/guide/routing.html#official-router)
+  - [Vue Router for Everyone (myndband)](https://vueschool.io/courses/vue-router-for-everyone?friend=vuejs)
 - [Svelte](https://svelte.dev/tutorial/basics)
+  - framework-less framework
 
 ---
 
