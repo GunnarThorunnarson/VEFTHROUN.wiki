@@ -1,6 +1,7 @@
 ## Guides
 * [The 2020 Web Developer Roadmap](https://levelup.gitconnected.com/the-2020-web-developer-roadmap-76503ddfb327)
 * [Framendavefþróun - handbók](https://frontendmasters.com/books/front-end-handbook/2019/)
+* [he Most Popular JavaScript Frameworks in 2021](https://javascript.plainenglish.io/the-most-popular-javascript-frameworks-in-2021-a2fe62174df6)
 
 ---
 
@@ -39,7 +40,8 @@
 - [Vue Router for Everyone (myndband)](https://vueschool.io/courses/vue-router-for-everyone?friend=vuejs)
 
 #### Svelte
-
+- framework-less framework
+- 
 - [Svelte](https://svelte.dev/tutorial/basics)
 
 
