@@ -6,6 +6,7 @@
 * [Framendavefþróun](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Framendavef%C3%BEr%C3%B3un)
 * [Vefhönnun](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Vefh%C3%B6nnun)
 * [Gögn](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Gagnavinnsla)
+* [Progressive Web Apps](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Progressive-Web-Apps-(PWA))
 
 
 ### Verkefni 
