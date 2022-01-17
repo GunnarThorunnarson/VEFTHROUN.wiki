@@ -3,7 +3,7 @@
 * [Kennsluáætlun](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/VEF%C3%9E2V%C3%9E05DU.pdf) 
 * [Hugmyndavinna](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Hugmyndavinna)
 * [Skipulag og vinnuflæði](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Skipulag-og-vinnufl%C3%A6%C3%B0i)
-* [Framendavefþróun](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Framenda-vef%C3%BEr%C3%B3un)
+* [Framendavefþróun](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Framendavef%C3%BEr%C3%B3un)
 * [Vefhönnun](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Vefh%C3%B6nnun)
 * [Gögn](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Gagnavinnsla)
 
