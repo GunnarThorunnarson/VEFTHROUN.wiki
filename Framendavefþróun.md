@@ -19,7 +19,7 @@
 
 ### Vanilla JavaScript
 
-- [Organizing your JavaScript code](https://www.theodinproject.com/courses/javascript/lessons/introduction#organizing-your-javascript-code)
+- [Organizing your JavaScript code](https://www.theodinproject.com/paths/full-stack-javascript/courses/javascript/lessons/organizing-your-javascript-code-introduction)
 - [How I Implemented my own SPA Routing System in Vanilla JS](https://medium.com/@bryanmanuele/how-i-implemented-my-own-spa-routing-system-in-vanilla-js-49942e3c4573)
 - [Tiny Express-inspired client-side router.](https://github.com/visionmedia/page.js)
 - [Build a state management system with vanilla JavaScript](https://css-tricks.com/build-a-state-management-system-with-vanilla-javascript/)
