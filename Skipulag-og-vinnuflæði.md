@@ -16,22 +16,16 @@
 - [Working with GitHub in VS Code](https://code.visualstudio.com/docs/editor/github)
 - [Github Learning Lab](https://lab.github.com/)
 
-
-<!--
-- [Ítarefni: Scrum](https://www.scrumguides.org/scrum-guide.html)
--->
-
 ---
 
 ### Vinnuflæði
-- [Git vinnuflæði fyrirlestur](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/gogn/Git_fyrirlestur.pdf)
-- [Understanding the GitHub flow](https://guides.github.com/introduction/flow/)
-- [How To Avoid Making Giant Pull Requests](https://revelry.co/pull-requests-code-review/)
-- [Gitflow: A successful Git branching model](https://nvie.com/posts/a-successful-git-branching-model/)
+- [Hvað er Scrum](https://www.scrum.org/resources/what-is-scrum)
+   - [Scrum Guide](https://www.scrumguides.org/scrum-guide.html)
+- [Git vinnuflæði fyrirlestur (pdf)](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/gogn/Git_fyrirlestur.pdf)
+   - [Gitflow: A successful Git branching model](https://nvie.com/posts/a-successful-git-branching-model/)
 
 <!--
 ![Skýringarmynd af Gitflow](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/myndir/Gitflow.svg)
 
 Þessi mynd sýnir virkni Gitflow. Eitt `main` branch heldur utan um stable útgáfu appsins hverju sinni. `develop` branch-ið er uppfært þegar eiginleikar (`feature` eða `bugfix`) eru tilbúin. `feature` branch verða búin til þegar einhver vill prófa að bæta einhverju nýju við og ef það virkar vel verður það merge-að `develop` branchinu. Þegar tími er til kominn eru búin til `release` sem eru sameinuð við `master` branch-ið.
-
 -->
