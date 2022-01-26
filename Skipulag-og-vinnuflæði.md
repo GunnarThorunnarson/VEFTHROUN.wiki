@@ -1,5 +1,5 @@
 
-#### Git 
+### Git 
 
 - [Git leiðbeiningar á íslensku](https://github.com/gaui/git)
 - [Git Handbók á íslensku (pdf)](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/gogn/Git_Handbok_islensk.pdf)
@@ -7,7 +7,7 @@
 
 ---
 
-#### GitHub
+### GitHub
 
 - ​[Working with GitHub in VS Code](https://code.visualstudio.com/docs/editor/github)
 - [Github Learning Lab](https://lab.github.com/)
@@ -29,7 +29,7 @@
 
 ---
 
-#### Skipulag með GitHub
+### Skipulag með GitHub
 
 - [How to setup a GitHub organization, project and team](https://github.com/collab-uniba/socialcde4eclipse/wiki/How-to-setup-a-GitHub-organization,-project-and-team)
 - [Github Project managment](https://github.com/features/project-management/)
