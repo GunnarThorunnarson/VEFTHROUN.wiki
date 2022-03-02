@@ -5,8 +5,9 @@
 * [Skipulag og vinnuflæði](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Skipulag-og-vinnufl%C3%A6%C3%B0i)
 * [Framendavefþróun](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Framendavef%C3%BEr%C3%B3un)
 * [Vefhönnun](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Vefh%C3%B6nnun)
+<!--
 * [Gögn](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Gagnavinnsla)
-
+-->
 
 ### Verkefni 
 
