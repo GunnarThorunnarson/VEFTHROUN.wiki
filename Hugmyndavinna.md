@@ -12,10 +12,9 @@
    1. [User Flows vs. Wireframes](https://careerfoundry.com/en/blog/ux-design/user-flows-vs-wireframes/)
    1. [Wireframing for beginners](https://uxmastery.com/wireframing-for-beginners/) 
    1. [How to make your first wireframe (+ video intro)](https://www.invisionapp.com/inside-design/how-to-wireframe/)
-   1. Pappír: 
-      - [How paper wireframing will make you a better designer](https://blog.prototypr.io/how-paper-wireframing-will-make-you-a-better-designer-5a57db8dca13)
-      - [Wireframes templates til að prenta út](https://sneakpeekit.com/)
-   1. hugbúnaður: [Draw.io](https://www.draw.io/), [UXPin (basic)](https://www.uxpin.com/)
+   1. [How paper wireframing will make you a better designer](https://blog.prototypr.io/how-paper-wireframing-will-make-you-a-better-designer-5a57db8dca13)
+   1. [Wireframes templates til að prenta út](https://sneakpeekit.com/)
+   1. hugbúnaður: [Draw.io](https://www.draw.io/)
 
 <!--
    - [Ítarefni: Web Design: Wireframes to Prototypes (Coursera)](https://www.coursera.org/learn/web-design-wireframes-prototypes?action=enroll)
