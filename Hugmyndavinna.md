@@ -9,8 +9,7 @@
 ---
 
 ### Wireframes 
-   1. [User Flows](https://careerfoundry.com/en/blog/ux-design/what-are-user-flows/)
-   1. [User Flows vs. Wireframes: What’s the Difference?](https://careerfoundry.com/en/blog/ux-design/user-flows-vs-wireframes/)
+   1. [User Flows vs. Wireframes](https://careerfoundry.com/en/blog/ux-design/user-flows-vs-wireframes/)
    1. [Wireframing for beginners](https://uxmastery.com/wireframing-for-beginners/) 
    1. [How to make your first wireframe (+ video intro)](https://www.invisionapp.com/inside-design/how-to-wireframe/)
    1. Pappír: 
