@@ -10,7 +10,7 @@
 ### GitHub
 
 - ​[Working with GitHub in VS Code](https://code.visualstudio.com/docs/editor/github)
-- [Github Learning Lab](https://lab.github.com/)
+- [Github skills](https://skills.github.com/)
 
 ---
 
