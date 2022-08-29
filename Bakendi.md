@@ -5,8 +5,6 @@
 - [Flask Mega-Tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
 - [FLask todoapp](https://morioh.com/p/0211e637f4db)
 
----
-
 ### Söfn
 
 Form 
@@ -15,7 +13,6 @@ Form
 - [TinyMCE](https://www.tiny.cloud/)
 - flask_bcrypt (hash lykilorð)
 
----
 
 ### Gagnagrunnar 
 - SQLite
