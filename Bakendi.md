@@ -1,4 +1,4 @@
-# Flask
+## Flask
 
 ### Flask tutorials
 - [Python Flask From Scratch](https://www.youtube.com/watch?v=zRwy8gtgJ1A)
@@ -18,7 +18,7 @@
 
 ---
 
-# Node.JS
+## Node.JS
 - [Node.js](https://nodejs.org/en/)
 
 
