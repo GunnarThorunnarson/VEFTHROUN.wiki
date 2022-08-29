@@ -3,7 +3,7 @@ The backend is where you communicate with the database, handle business logic, a
 
 ---
 
-## Flask (backend framework)
+### Flask (backend framework)
 
 #### Tutorials
 - [Python Flask From Scratch](https://www.youtube.com/watch?v=zRwy8gtgJ1A)
@@ -23,13 +23,13 @@ The backend is where you communicate with the database, handle business logic, a
 
 ---
 
-## NodeJS (backend JS framework)
+### NodeJS (backend JS framework)
 - [Node.js](https://nodejs.org/en/)
 
 
 ---
 
-## APIs
+### APIs
 
 - [An Introduction to APIs](https://zapier.com/learn/apis/)
 - [Create A REST API With JSON Server](https://medium.com/codingthesmartway-com-blog/create-a-rest-api-with-json-server-36da8680136d)
@@ -41,7 +41,7 @@ The backend is where you communicate with the database, handle business logic, a
 
 ---
 
-## Web Scraping
+### Web Scraping
 - [Scrape a site with Node and Cheerio in 5 minutes](https://medium.com/@dylan.sather/scrape-a-site-with-node-and-cheerio-in-5-minutes-4617daee3384)
 - [The Ultimate Guide to Web Scraping with Node.js](https://www.freecodecamp.org/news/the-ultimate-guide-to-web-scraping-with-node-js-daa2027dcd3/)
 - [Web Scraping with Node.js (myndband)](https://www.youtube.com/watch?v=eUYMiztBEdY)
