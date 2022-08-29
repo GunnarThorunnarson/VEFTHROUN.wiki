@@ -1,4 +1,3 @@
-### CSS og Hönnun 
 * [Material Design](https://material.io/)
 * [Design resources for developers](https://github.com/bradtraversy/design-resources-for-developers)
 * [How to Organize Your CSS with a Modular Architecture
