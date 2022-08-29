@@ -17,10 +17,9 @@ Frontend development is how we build user interfaces for the web. You must have 
 
 ### JS Frameworks
 [The Most Popular JavaScript Frameworks in 2022](https://javascript.plainenglish.io/the-most-popular-javascript-frameworks-in-2021-a2fe62174df6)
-  - [React](https://reactjs.org/)
+  - [React](https://reactjs.org/) og [Preact](https://preactjs.com/)
   - [Vue.js (Version 3)](https://v3.vuejs.org/)
-  - [Svelte](https://svelte.dev/tutorial/basics)
-
+  - [Svelte](https://svelte.dev/) tiny framework.
 <!--
   - [Vue Routing](https://v3.vuejs.org/guide/routing.html#official-router)
   - [Vue Router for Everyone (myndband)](https://vueschool.io/courses/vue-router-for-everyone?friend=vuejs)
