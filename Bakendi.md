@@ -1,7 +1,9 @@
+The backend is where you communicate with the database, handle business logic, and send the necessary data to the frontend.
 [Backend Development](https://levelup.gitconnected.com/the-2020-web-developer-roadmap-76503ddfb327#eb3d)
+
 ---
 
-## Flask
+## Flask (backend framework)
 
 #### Tutorials
 - [Python Flask From Scratch](https://www.youtube.com/watch?v=zRwy8gtgJ1A)
@@ -21,7 +23,7 @@
 
 ---
 
-## Node.JS
+## NodeJS (backend JS framework)
 - [Node.js](https://nodejs.org/en/)
 
 
