@@ -9,8 +9,10 @@
 - [The Most Popular JavaScript Frameworks in 2021](https://javascript.plainenglish.io/the-most-popular-javascript-frameworks-in-2021-a2fe62174df6)
 - [React](https://reactjs.org/)
 - [Vue.js (Version 3)](https://v3.vuejs.org/)
+<!--
   - [Vue Routing](https://v3.vuejs.org/guide/routing.html#official-router)
   - [Vue Router for Everyone (myndband)](https://vueschool.io/courses/vue-router-for-everyone?friend=vuejs)
+-->
 - [Svelte](https://svelte.dev/tutorial/basics)
 
 
