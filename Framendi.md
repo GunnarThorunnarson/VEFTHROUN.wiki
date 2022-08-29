@@ -1,14 +1,14 @@
-### Guides
+* [Learn Frontend Development](https://levelup.gitconnected.com/the-2020-web-developer-roadmap-76503ddfb327#eb3d)
 * [Framendavefþróun - handbók](https://frontendmasters.com/books/front-end-handbook/2019/)
 * [Understanding client-side web development tools](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Understanding_client-side_tools)
 
 ---
 
-### JS Frameworks 
+### JS Frameworks
 - [The Most Popular JavaScript Frameworks in 2022](https://javascript.plainenglish.io/the-most-popular-javascript-frameworks-in-2021-a2fe62174df6)
-- [React](https://reactjs.org/)
-- [Vue.js (Version 3)](https://v3.vuejs.org/)
-- [Svelte](https://svelte.dev/tutorial/basics)
+  - [React](https://reactjs.org/)
+  - [Vue.js (Version 3)](https://v3.vuejs.org/)
+  - [Svelte](https://svelte.dev/tutorial/basics)
 
 <!--
   - [Vue Routing](https://v3.vuejs.org/guide/routing.html#official-router)
