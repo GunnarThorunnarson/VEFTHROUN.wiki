@@ -25,7 +25,11 @@ The backend is where you communicate with the database, handle business logic, a
 
 ### NodeJS (backend JS framework)
 - [Node.js](https://nodejs.org/en/)
-
+- Web Scraping with Node.JS, [The Ultimate Guide](https://www.freecodecamp.org/news/the-ultimate-guide-to-web-scraping-with-node-js-daa2027dcd3/)
+<!--
+  - [Web Scraping with Node.js (myndband)](https://www.youtube.com/watch?v=eUYMiztBEdY)
+  - [Scrape a site with Node and Cheerio in 5 minutes](https://medium.com/@dylan.sather/scrape-a-site-with-node-and-cheerio-in-5-minutes-4617daee3384)
+-->
 
 ---
 
@@ -39,11 +43,5 @@ The backend is where you communicate with the database, handle business logic, a
 - [GraphQL](https://graphql.org/)
 -->
 
----
-
-### Web Scraping
-- [Scrape a site with Node and Cheerio in 5 minutes](https://medium.com/@dylan.sather/scrape-a-site-with-node-and-cheerio-in-5-minutes-4617daee3384)
-- [The Ultimate Guide to Web Scraping with Node.js](https://www.freecodecamp.org/news/the-ultimate-guide-to-web-scraping-with-node-js-daa2027dcd3/)
-- [Web Scraping with Node.js (myndband)](https://www.youtube.com/watch?v=eUYMiztBEdY)
 
 ---
