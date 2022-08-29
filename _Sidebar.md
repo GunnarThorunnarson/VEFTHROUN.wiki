@@ -6,7 +6,7 @@
 4. Stafli
    * [Vefhönnun](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Vefh%C3%B6nnun)
    * [Framendavefþróun](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Framendavef%C3%BEr%C3%B3un)
-   * [Bakendi]()
+   * [Bakendi](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Flask)
 -->
 
 ### Verkefni 
