@@ -5,7 +5,7 @@
 
 ---
 
-### Gagnleg söfn með Flask
+### Söfn
 
 Form 
 - WTForm
@@ -15,7 +15,7 @@ Form
 
 ---
 
-Gagnagrunnar 
+### Gagnagrunnar 
 - SQLite
 - SQLAlchemy (gagnagrunnur)
 - Firebase og pyrebase4
