@@ -4,7 +4,7 @@ The backend is where you communicate with the database, handle business logic, a
 ---
 
 ### Flask (backend framework)
-- [Vefforritun 2 (3.önn)][(https://github.com/vefthroun/namsefni/](https://github.com/vefthroun/Namsefni/tree/main/2-Flask))
+- [Vefforritun 2 (3.önn)](https://github.com/vefthroun/Namsefni/tree/main/2-Flask#hva%C3%B0-er-flask)
 
 #### Tutorials
 - [Python Flask From Scratch](https://www.youtube.com/watch?v=zRwy8gtgJ1A)
