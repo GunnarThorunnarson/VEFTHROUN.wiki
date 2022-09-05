@@ -3,7 +3,7 @@
 
 - [Git leiðbeiningar á íslensku](https://github.com/gaui/git)
 - [Git Handbók á íslensku (pdf)](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/gogn/Git_Handbok_islensk.pdf)
-- [Myndband: Version Control in VS Code](https://code.visualstudio.com/docs/introvideos/versioncontrol) og [greinin](https://code.visualstudio.com/docs/editor/versioncontrol) 
+- [Myndband: Version Control in VS Code](https://code.visualstudio.com/docs/introvideos/versioncontrol) og [Using Git in VS Code](https://code.visualstudio.com/docs/editor/versioncontrol) 
 
 ---
 
