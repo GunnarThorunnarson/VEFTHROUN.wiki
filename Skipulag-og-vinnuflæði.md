@@ -3,14 +3,14 @@
 
 - [Git leiðbeiningar á íslensku](https://github.com/gaui/git)
 - [Git Handbók á íslensku (pdf)](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/gogn/Git_Handbok_islensk.pdf)
-- Using Version Control in VS Code [intro myndband](https://code.visualstudio.com/docs/introvideos/versioncontrol) og [guide](https://code.visualstudio.com/docs/editor/versioncontrol) 
+- [Myndband: Version Control in VS Code](https://code.visualstudio.com/docs/introvideos/versioncontrol) og [greinin](https://code.visualstudio.com/docs/editor/versioncontrol) 
 
 ---
 
 ### GitHub
 
-- ​[Working with GitHub in VS Code](https://code.visualstudio.com/docs/editor/github)
 - [Github skills](https://skills.github.com/)
+- ​[Working with GitHub in VS Code](https://code.visualstudio.com/docs/editor/github)
 
 ---
 
