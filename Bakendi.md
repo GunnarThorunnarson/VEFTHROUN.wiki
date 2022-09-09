@@ -12,20 +12,19 @@ The backend is where you communicate with the database, handle business logic, a
 - [Flask Mega-Tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
 - [FLask todoapp](https://morioh.com/p/0211e637f4db)
 
-#### Söfn 
+#### Viðbætur og söfn.
 - WTForm
 - flask_login, UserMixin, LoginManager
 - flask_bcrypt (hash lykilorð)
 - [TinyMCE](https://www.tiny.cloud/)
-
-#### Gagnagrunnar 
-- SQLite
-- SQLAlchemy (gagnagrunnur)
-- Firebase og pyrebase4
+- SQLAlchemy (ORM)
+- Pyrebase4 fyrir Firebase.
 
 ---
 
-### NodeJS (backend JS framework)
+<!--
+
+### NodeJS 
 - [Node.js](https://nodejs.org/en/)
 - Web Scraping with Node.JS, [The Ultimate Guide](https://www.freecodecamp.org/news/the-ultimate-guide-to-web-scraping-with-node-js-daa2027dcd3/)
 <!--
@@ -41,9 +40,7 @@ The backend is where you communicate with the database, handle business logic, a
 - [Create A REST API With JSON Server](https://medium.com/codingthesmartway-com-blog/create-a-rest-api-with-json-server-36da8680136d)
 - [Introduction to web APIs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction)
 - [Third-party APIs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Third_party_APIs)
-<!--
-- [GraphQL](https://graphql.org/)
--->
-
 
 ---
+
+-->
