@@ -20,7 +20,6 @@ The backend is where you communicate with the database, handle business logic, a
 - SQLAlchemy (ORM)
 - Pyrebase4 fyrir Firebase.
 
----
 
 <!--
 
@@ -37,6 +36,5 @@ The backend is where you communicate with the database, handle business logic, a
 - [Introduction to web APIs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction)
 - [Third-party APIs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Third_party_APIs)
 
----
 
 -->
