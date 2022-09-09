@@ -1,6 +1,5 @@
 Frontend development is how we build user interfaces for the web. You must have a strong foundation in JavaScript as well as understanding how HTML/CSS work.
 
-* [Learn Frontend Development](https://levelup.gitconnected.com/the-2020-web-developer-roadmap-76503ddfb327#eb3d)
 * [Framendavefþróun - handbók](https://frontendmasters.com/books/front-end-handbook/2019/)
 * [Understanding client-side web development tools](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Understanding_client-side_tools)
 
