@@ -2,7 +2,7 @@ Frontend development is how we build user interfaces for the web. You must have 
 
 ---
 
-### Vefhönnun (CSS)
+### Vefhönnun 
 * [Material Design](https://material.io/)
 * [Design resources for developers](https://github.com/bradtraversy/design-resources-for-developers)
 * [UX Project Checklist](https://uxchecklist.github.io/)
@@ -12,7 +12,7 @@ Frontend development is how we build user interfaces for the web. You must have 
 
 ---
 
-### JS Frameworks
+### JavaScript Frameworks
 [The Most Popular JavaScript Frameworks in 2022](https://javascript.plainenglish.io/the-most-popular-javascript-frameworks-in-2021-a2fe62174df6)
   - [React](https://reactjs.org/) og [Preact](https://preactjs.com/)
   - [Vue.js](https://v3.vuejs.org/) (Version 3)
