@@ -2,8 +2,8 @@
 - [Kennsluáætlun](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/VEF%C3%9E3V%C3%9E05DU_H22-1.pdf)
 1. [Hugmyndavinna](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Hugmyndavinna)
 2. [Skipulag og vinnuflæði](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Skipulag-og-vinnufl%C3%A6%C3%B0i)
-3. [Framendi](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Framendi)
-4. [Bakendi](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Bakendi)
+3. [Framendavefþróun](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Framendi)
+4. [Flask](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Flask)
 
 
 ### Verkefni 
