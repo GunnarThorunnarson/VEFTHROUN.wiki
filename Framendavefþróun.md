@@ -7,6 +7,8 @@ Frontend development is how we build user interfaces for the web. You must have 
 * [Design resources for developers](https://github.com/bradtraversy/design-resources-for-developers)
 * [UX Project Checklist](https://uxchecklist.github.io/)
 
+---
+
 ### CSS 
 * [How to Organize Your CSS with a Modular Architecture
 (OOCSS, BEM, SMACSS)](https://snipcart.com/blog/organize-css-modular-architecture)
