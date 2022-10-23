@@ -11,7 +11,8 @@ The backend is where you communicate with the database, handle business logic, a
 - [Python Flask From Scratch](https://www.youtube.com/watch?v=zRwy8gtgJ1A)
 - [Flask Mega-Tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
 - [FLask todoapp](https://morioh.com/p/0211e637f4db)
-- [Data Structures For Python Developers (w/ Flask) - Course](https://www.youtube.com/watch?v=74NW-84BqbA&ab_channel=freeCodeCamp.org)
+- [Data Structures For Python Developers (w/ Flask) - Course](https://www.youtube.com/watch?v=74NW-84BqbA&ab_channel=freeCodeCamp.org) 
+   - [Common Python Data Structures (Guide)](https://realpython.com/python-data-structures/)
 
 #### Viðbætur og söfn.
 - WTForm
