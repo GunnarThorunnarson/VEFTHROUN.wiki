@@ -11,8 +11,21 @@ The backend is where you communicate with the database, handle business logic, a
 - [Python Flask From Scratch](https://www.youtube.com/watch?v=zRwy8gtgJ1A)
 - [Flask Mega-Tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
 - [FLask todoapp](https://morioh.com/p/0211e637f4db)
-- [Data Structures For Python Developers (w/ Flask) - Course](https://www.youtube.com/watch?v=74NW-84BqbA&ab_channel=freeCodeCamp.org) 
-   - [Common Python Data Structures (Guide)](https://realpython.com/python-data-structures/)
+
+---
+
+#### API
+API (application programming interface) stendur fyrir forritunarviðmót og er leið til að hafa forritunarleg samskipti við tiltekinn hugbúnaðaríhlut. API hjálpa ekki aðeins notendum að hafa samskipti við forrit heldur gera tveimur eða mörgum forritum kleift að hafa samskipti sín á milli.  
+
+- [What is an API?](https://www.youtube.com/watch?v=s7wmiS2mSXY) _(myndband)_.
+- [An Introduction to APIs](https://zapier.com/learn/apis/chapter-1-introduction-to-apis/)  _client/server, HTTP, data format, key authentication_.
+
+---
+
+#### Vefgreinar
+* [Creating Web APIs with Python and Flask](https://programminghistorian.org/en/lessons/creating-apis-with-python-and-flask)
+* [Python and REST APIs: Interacting With Web Services](https://realpython.com/api-integration-in-python/)
+* [Data Structures For Python Developers (w/ Flask) - Course](https://www.youtube.com/watch?v=74NW-84BqbA&ab_channel=freeCodeCamp.org) 
 
 #### Viðbætur og söfn.
 - WTForm
