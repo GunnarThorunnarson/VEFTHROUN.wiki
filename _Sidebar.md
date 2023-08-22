@@ -1,5 +1,5 @@
 ### Efnisyfirlit
-- [Kennsluáætlun](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/VEF%C3%9E3V%C3%9E05DU_H22-1.pdf)
+- [Kennsluáætlun]()
 1. [Hugmyndavinna](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Hugmyndavinna)
 2. [Skipulag og vinnuflæði](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Skipulag-og-vinnufl%C3%A6%C3%B0i)
 3. [Framendavefþróun](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Framendavef%C3%BEr%C3%B3un)
