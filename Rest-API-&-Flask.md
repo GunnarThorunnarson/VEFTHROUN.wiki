@@ -1,22 +1,17 @@
 
-The backend is where you communicate with the database, handle business logic, and send the necessary data to the frontend.
-[Backend Development](https://levelup.gitconnected.com/the-2020-web-developer-roadmap-76503ddfb327#eb3d)
+The backend is where you communicate with the database, handle business logic, and send the necessary data to the frontend, [Backend Development](https://levelup.gitconnected.com/the-2020-web-developer-roadmap-76503ddfb327#eb3d).
 
-## Flask
 [Flask](https://flask.palletsprojects.com/en/2.2.x/) er Python veframmi (_web framework_) sem er byggður á litlum kjarna og auðvelt er að framlengja hann með viðbótum í pakkaformi (_package manager_). Flask er talið meira _Pythonic_ en Django veframminn vegna þess að Flask vefforrit er skýrara (_explicit_). Flask er auðvelt fyrir byrjendur, það hefur lítin grunnkóða (_boilerplate_) til að koma einföldu vefforriti í gang, [Flask API](https://tedboy.github.io/flask/interface_api.html).
 
 > [Node.js vs. Flask](https://hostadvice.com/blog/web-hosting/node-js/node-js-vs-flask/#:~:text=Developers%20can%20leverage%20these%20frameworks,created%20to%20extend%20existing%20microframeworks.)
 
----
 
-### Flask Tutorials
+#### Flask Tutorials
 - [Python Flask From Scratch](https://www.youtube.com/watch?v=zRwy8gtgJ1A)
 - [Flask Mega-Tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
 - [FLask todoapp](https://morioh.com/p/0211e637f4db)
 
----
-
-### Flask viðbætur og söfn.
+#### Flask viðbætur og söfn.
 - WTForm
 - flask_login, UserMixin, LoginManager
 - flask_bcrypt (hash lykilorð)
