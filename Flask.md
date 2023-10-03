@@ -1,15 +1,15 @@
+
 The backend is where you communicate with the database, handle business logic, and send the necessary data to the frontend.
 [Backend Development](https://levelup.gitconnected.com/the-2020-web-developer-roadmap-76503ddfb327#eb3d)
 
+## Flask
+[Flask](https://flask.palletsprojects.com/en/2.2.x/) er Python veframmi (_web framework_) sem er byggður á litlum kjarna og auðvelt er að framlengja hann með viðbótum í pakkaformi (_package manager_). Flask er talið meira _Pythonic_ en Django veframminn vegna þess að Flask vefforrit er skýrara (_explicit_). Flask er auðvelt fyrir byrjendur, það hefur lítin grunnkóða (_boilerplate_) til að koma einföldu vefforriti í gang, [Flask API](https://tedboy.github.io/flask/interface_api.html).
+
+> [Node.js vs. Flask](https://hostadvice.com/blog/web-hosting/node-js/node-js-vs-flask/#:~:text=Developers%20can%20leverage%20these%20frameworks,created%20to%20extend%20existing%20microframeworks.)
+
 ---
 
-### Flask (backend framework)
-- [Flask heimasíðan](https://flask.palletsprojects.com/en/2.2.x/)
-- [Vefforritun 2 (3.önn)](https://github.com/vefthroun/Namsefni/tree/main/2-Flask#hva%C3%B0-er-flask)
-
----
-
-### Tutorials
+### Flask Tutorials
 - [Python Flask From Scratch](https://www.youtube.com/watch?v=zRwy8gtgJ1A)
 - [Flask Mega-Tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
 - [FLask todoapp](https://morioh.com/p/0211e637f4db)
@@ -26,24 +26,14 @@ The backend is where you communicate with the database, handle business logic, a
 
 ---
 
-### API
-API (application programming interface) stendur fyrir forritunarviðmót og er leið til að hafa forritunarleg samskipti við tiltekinn hugbúnaðaríhlut. API hjálpa ekki aðeins notendum að hafa samskipti við forrit heldur gera tveimur eða mörgum forritum kleift að hafa samskipti sín á milli.  
+## REST API
+API (application programming interface) stendur fyrir forritunarviðmót og er leið til að hafa forritunarleg samskipti við tiltekinn hugbúnaðaríhlut. API hjálpa ekki aðeins notendum að hafa samskipti við forrit heldur gera tveimur eða mörgum forritum kleift að hafa samskipti sín á milli. Sjá nánar [What is an API?](https://www.youtube.com/watch?v=s7wmiS2mSXY) _(myndband)_. og [An Introduction to APIs](https://zapier.com/learn/apis/chapter-1-introduction-to-apis/)  _client/server, HTTP, data format, key authentication_.
 
-- [What is an API?](https://www.youtube.com/watch?v=s7wmiS2mSXY) _(myndband)_.
-- [An Introduction to APIs](https://zapier.com/learn/apis/chapter-1-introduction-to-apis/)  _client/server, HTTP, data format, key authentication_.
-
-
-#### Vefgreinar
 * [Creating Web APIs with Python and Flask](https://programminghistorian.org/en/lessons/creating-apis-with-python-and-flask)
 * [Python and REST APIs: Interacting With Web Services](https://realpython.com/api-integration-in-python/)
 * [Data Structures For Python Developers (w/ Flask) - Course](https://www.youtube.com/watch?v=74NW-84BqbA&ab_channel=freeCodeCamp.org) 
 
 
-
 <!--
-
-### NodeJS 
-- [Node.js](https://nodejs.org/en/)
-- Web Scraping with Node.JS, [The Ultimate Guide](https://www.freecodecamp.org/news/the-ultimate-guide-to-web-scraping-with-node-js-daa2027dcd3/)
-
+- [Vefforritun 2 (3.önn)](https://github.com/vefthroun/Namsefni/tree/main/2-Flask#hva%C3%B0-er-flask)
 -->
