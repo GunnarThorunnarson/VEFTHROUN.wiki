@@ -8,8 +8,8 @@
 
 ### Verkefni (Vetur 2022)
 
-* [Verkefni 1](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/Verkefni/Verkefni1.md)
-* [Verkefni 2](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/Verkefni/Verkefni2.md)
-* [Verkefni 3](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/Verkefni/Verkefni3.md)
-* [Verkefni 4](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/Verkefni/Verkefni4.md)
-* [Verkefni 5](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/Verkefni/Verkefni5.md)
+* [Verkefni 1 (hugmyndavinna)](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/Verkefni/Verkefni1.md)
+* [Verkefni 2 (skipulag)](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/Verkefni/Verkefni2.md)
+* [Verkefni 3 (hönnun)](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/Verkefni/Verkefni3.md)
+* [Verkefni 4 (framendi)](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/Verkefni/Verkefni4.md)
+* [Verkefni 5 (bakendi)](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/Verkefni/Verkefni5.md)
