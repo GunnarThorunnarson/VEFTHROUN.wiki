@@ -28,9 +28,9 @@ API (application programming interface) stendur fyrir forritunarviðmót og er l
 
 * [Python and REST APIs: Interacting With Web Services](https://realpython.com/api-integration-in-python/)
 * [Creating Web APIs with Python and Flask](https://programminghistorian.org/en/lessons/creating-apis-with-python-and-flask)
-* [Data Structures For Python Developers (w/ Flask) - Course](https://www.youtube.com/watch?v=74NW-84BqbA&ab_channel=freeCodeCamp.org) 
 
 
 <!--
+* [Data Structures For Python Developers (w/ Flask) - Course](https://www.youtube.com/watch?v=74NW-84BqbA&ab_channel=freeCodeCamp.org) 
 - [Vefforritun 2 (3.önn)](https://github.com/vefthroun/Namsefni/tree/main/2-Flask#hva%C3%B0-er-flask)
 -->
