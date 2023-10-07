@@ -1,4 +1,6 @@
-Frontend development is how we build user interfaces for the web. You must have a strong foundation in JavaScript as well as understanding how HTML/CSS work. [Handbók](https://frontendmasters.com/books/front-end-handbook/2019/) um framendavefþróun.
+Frontend development is how we build user interfaces for the web. You must have a strong foundation in JavaScript as well as understanding how HTML/CSS work. 
+
+> [Handbók](https://frontendmasters.com/books/front-end-handbook/2019/) um framendavefþróun.
 
 ---
 
