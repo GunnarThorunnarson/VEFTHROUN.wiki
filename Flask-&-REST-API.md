@@ -11,6 +11,7 @@ The backend is where you communicate with the database, handle business logic, a
 - [Flask Mega-Tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
 - [FLask todoapp](https://morioh.com/p/0211e637f4db)
 
+<!--
 **Flask viðbætur og söfn:**
 - WTForm
 - flask_login, UserMixin, LoginManager
@@ -18,6 +19,7 @@ The backend is where you communicate with the database, handle business logic, a
 - [TinyMCE](https://www.tiny.cloud/)
 - Pyrebase4 fyrir Firebase.
 - SQLAlchemy (ORM)
+-->
 
 ---
 
