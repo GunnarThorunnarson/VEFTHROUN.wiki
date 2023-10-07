@@ -19,9 +19,10 @@ Frontend development is how we build user interfaces for the web. You must have 
 
 ---
 
-### React
+### Framenda vefforritun (JavaScript)
 - [The Most Popular JavaScript Frameworks in 2023](https://theme-selection.medium.com/the-most-popular-javascript-frameworks-in-2021-a2fe62174df6)
 - [React](https://reactjs.org/) 
+- [Typescript](https://www.typescriptlang.org/)
 
 
 <!--
