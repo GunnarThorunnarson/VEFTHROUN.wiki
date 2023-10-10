@@ -16,8 +16,8 @@
 
 ### Verkefnin:
 
-1. Hönnun (hugmyndavinna) (10%)
+1. Hönnun (10%)
 2. Hópvinnuflæði og skipulag (15%)
 3. Viðmót (25%)
-4. Forritun (framendi) (25%)
-5. Gagnavinnsla (bakendi) (25%)
+4. Framendi (25%)
+5. Bakendi (25%)
