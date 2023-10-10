@@ -26,12 +26,12 @@
 
 ### Fyrirkomulag:
 
-- [ ] Unnið er eftir Agile-Scrum og nemendur vinna í hópum (3 saman) og skipta verkum.
-- [ ] Regluleg skil (push) á Github frá hverjum nemanda (lágmark 1 pr viku).
-- [ ] Fyrsti tími vikunnar þá þurfa nemendur að útbúa TODO í PROJECTS á Github fyrir vikuna.
-- [ ] Síðasti tími vikunnar er stöðufundur og verkefnastaða með hópum með kennara þar sem farið er yfir In Process/Done í Github Projects. 
-- [ ] Notum Teams spjallhópa (eða discord) til að kennari geti fylgst með virkni í tímum, vinnuframlagi og geta komið með ábendingar sem og þegar einhver kemst ekki í tíma eða ef tíminn þarf að færast í fjarnám (veikindi). 
-- [ ] Hver nemandi heldur auk þess dagbók til að halda utan um lærdóm (ekki skila með skýrslu).
+- Unnið er eftir Agile-Scrum og nemendur vinna í hópum (3 saman) og skipta verkum.
+- Regluleg skil (push) á Github frá hverjum nemanda (lágmark 1 pr viku).
+- Fyrsti tími vikunnar þá þurfa nemendur að útbúa TODO í PROJECTS á Github fyrir vikuna.
+- Síðasti tími vikunnar er stöðufundur og verkefnastaða með hópum með kennara þar sem farið er yfir In Process/Done í Github Projects. 
+- Notum Teams spjallhópa (eða discord) til að kennari geti fylgst með virkni í tímum, vinnuframlagi og geta komið með ábendingar sem og þegar einhver kemst ekki í tíma eða ef tíminn þarf að færast í fjarnám (veikindi). 
+- Hver nemandi heldur auk þess dagbók til að halda utan um lærdóm (ekki skila með skýrslu).
 
 
    
