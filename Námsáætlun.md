@@ -14,7 +14,7 @@
 
 ---
 
-## Verkefnin Haust 2023
+### Verkefni:
 
 1. Hönnun (hugmyndavinna) (10%)
 2. Hópvinnuflæði og skipulag (15%)
