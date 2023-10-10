@@ -4,9 +4,9 @@
 | --- | --- | --- | --- |
 | 19.10 - 20.10 | x | x | Hugmyndavinna |  
 | 23.10 - 29.10 | Use cases & Wireframe | Verkefni 1 | Verkefni 1 | 
-| 30.10 - 05.11 | _Vetrarfrí_ | Git vinnuflæði og skipulag | Git & Github æfingar |  
+| 30.10 - 05.11 | _Vetrarfrí_ | Git vinnuflæði | Git & Github æfingar |  
 | 06.11 - 12.11 | React | React | React | 
-| 13.11 - 17.11 | Vefþróun | Vefþróun | Vefþróun | 
+| 13.11 - 17.11 | Skipulag með Github Projects | Vefþróun | Vefþróun | 
 | 20.11 - 24.11 | Vefþróun | Vefþróun | Vefþróun | 
 | 27.11 - 03.12 | Vefþróun | Vefþróun | Vefþróun | 
 | 04.12 - 10.12 | Vefþróun | Vefþróun | Vefþróun | 
