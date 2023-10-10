@@ -1,9 +1,9 @@
 ### Efnisyfirlit
-
-1. [Hugmyndavinna](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Hugmyndavinna)
-2. [Skipulag og vinnuflæði](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Skipulag-og-vinnufl%C3%A6%C3%B0i)
-3. [Framendavefþróun](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Framendavef%C3%BEr%C3%B3un)
-4. [REST API](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/REST-API)
+- [Námsáætlun](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/N%C3%A1ms%C3%A1%C3%A6tlun)
+- [Hugmyndavinna](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Hugmyndavinna)
+- [Skipulag og vinnuflæði](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Skipulag-og-vinnufl%C3%A6%C3%B0i)
+- [Framendavefþróun](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/Framendavef%C3%BEr%C3%B3un)
+- [REST API](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/REST-API)
 
 
 ### Verkefni (í vinnslu)
