@@ -6,7 +6,7 @@
 4. [REST API](https://github.com/GunnarThorunnarson/VEFTHROUN/wiki/REST-API)
 
 
-### Verkefni (Vetur 2022)
+### Verkefni (í vinnslu)
 
 * [Verkefni 1](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/Verkefni/Verkefni1.md) (hugmyndavinna)
 * [Verkefni 2](https://github.com/GunnarThorunnarson/VEFTHROUN/blob/master/Verkefni/Verkefni2.md) (skipulag & vinnuflæði)
