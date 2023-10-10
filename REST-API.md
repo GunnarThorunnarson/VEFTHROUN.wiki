@@ -1,9 +1,8 @@
 
 The backend is where you communicate with the database, handle business logic, and send the necessary data to the frontend, [Backend Development](https://levelup.gitconnected.com/the-2020-web-developer-roadmap-76503ddfb327#eb3d).
 
-> [Why Flask+React Should Be The Go-To Stack for New Startups](https://spencerporter2.medium.com/interpreted-why-flask-react-should-be-the-go-to-stack-for-new-startups-306c83d49169)
-
-> [Node.js vs. Flask](https://hostadvice.com/blog/web-hosting/node-js/node-js-vs-flask/#:~:text=Developers%20can%20leverage%20these%20frameworks,created%20to%20extend%20existing%20microframeworks.)
+- [Why Flask+React Should Be The Go-To Stack for New Startups](https://spencerporter2.medium.com/interpreted-why-flask-react-should-be-the-go-to-stack-for-new-startups-306c83d49169)
+- [Node.js vs. Flask](https://hostadvice.com/blog/web-hosting/node-js/node-js-vs-flask/#:~:text=Developers%20can%20leverage%20these%20frameworks,created%20to%20extend%20existing%20microframeworks.)
 
 
 
