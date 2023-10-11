@@ -1,4 +1,4 @@
-### Vikuáætlun (hópur 1, Gunnar kennari)
+### Vikuáætlun (hópur 1, Gunnar)
 
 | Vika | Mánudagur (4x50 mín) | Þriðjudagur (2x50 mín) | Fimmtudagur (2x50 mín) |
 | --- | --- | --- | --- |
