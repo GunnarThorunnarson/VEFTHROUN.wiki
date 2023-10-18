@@ -1,5 +1,6 @@
 Unnið er eftir hugmyndafræði [hönnunarspretts](https://blog.kolibri.is/h%C3%B6nnunarsprettir-sem-virka-13def1c083b8). 
 <br>
+
 Í hönnunarspretti er engin hugmynd slæm hugmynd. Allir fá nokkrar hugmyndir, tíma til að melta og pæla. Til að hámarka árangur hönnunarspretta og hönnunarhugsunar þarf að skapa rými til hugsa út fyrir kassann, gera tilraunir, gera mistök og læra af þeim. Allar hugmyndir ræddar í hóp og ein valin.
 
 
